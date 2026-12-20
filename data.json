@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T23:48:54.062719+00:00",
+ "generated": "2026-12-20T04:41:45.329820+00:00",
  "news_national": [
   {
    "title": "Seth Priebatsch - Bisnow",
@@ -7,6 +7,13 @@
    "date": "2026-12-19T18:26:26",
    "source": "Bisnow",
    "desc": "Seth Priebatsch\u00a0\u00a0Bisnow"
+  },
+  {
+   "title": "Top Stories \u2014 Bisnow Boston - Bisnow",
+   "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPdWN1TGRnSFBwZHdoWi1YM090akRtVng0cERDOXBxUTZTdFljbmhub050TFRCOHFvWHJIVTJoWDI4UmNKRlYyN2Z6bnUtQTFJR0NrbEVQbHJyMGd4UFNlRmhjRDEydGZJRXBxYmFiVWc2WFZaQjZHLUlxeVRESm1fRXV0QXZqS3llZ0s4SllwZ2g2M3otYW9iNXRqVWVmZ1F4NWRyYzJzOE9Zd1BrVWM1XzkwcHlhRHJURkY2LU5FM0lpdGlpMmpMMk5Pc1lEU3VFT0ZNelIxQ1MweU5SVm9Cc3doWUwxNE8zTnRwRkRFNzdrYW8yVFFxejNUaWpnVENGZ29vVXIwTk5Ld3pHUVE3NUI2aC1TWmpNTUtlaVR2eEJYUUNCRnRqdy1pdlpDQ3hTVkpBd3FZZzA3WC10eDBQRXEzckNWdlRKOW00OHNCRW5yOG1PWHpESzhZekExTEhVN0FrWWZERDBWVkpLNzZPcmRPRnBDaTFjYXkwSkJ4cVREQjZOQ19TN0ZENVZobDl0RWRtbkVtRTBMUERNQ0VfYmRQdTlCSEZacW5HRE9JTlVseUZYcTg5MU8wTXl5ZmNHUlltcWFUNA?oc=5",
+   "date": "2026-12-19T12:13:05",
+   "source": "Bisnow",
+   "desc": "Top Stories \u2014 Bisnow Boston\u00a0\u00a0Bisnow"
   },
   {
    "title": "John Sisk & Son Ltd - Bisnow",
@@ -273,13 +280,6 @@
    "date": "2026-12-17T14:12:55",
    "source": "Multifamily Housing News",
    "desc": "Exclusive: Irvine Co. Sells San Diego Community for $107M\u00a0\u00a0Multifamily Housing News"
-  },
-  {
-   "title": "Exclusive: Mill Creek Sells 360 Units in Dallas Suburb - Multifamily Housing News",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSnNKcDJabWxldzFsTkFkV1hJSWRqUy1fRU5ieVJaZkwwWjZXNXZma0lPcnltdU9IMXVVMmxSei01Ti0yMDlWUVh0V3g2WFZlMS02Y05JTHF2R0pVMHJpTXZYeFl2YVlnRDZKWm5CaldHLUltWHc3OHlLcVlId3cwYzk1RVR2OXc?oc=5",
-   "date": "2026-12-17T13:23:34",
-   "source": "Multifamily Housing News",
-   "desc": "Exclusive: Mill Creek Sells 360 Units in Dallas Suburb\u00a0\u00a0Multifamily Housing News"
   }
  ],
  "news_local": [
@@ -296,6 +296,13 @@
    "date": "2026-12-18T21:17:00",
    "source": "WMAR 2 News Baltimore",
    "desc": "Suspect at large after man shot dead behind Columbia apartment complex\u00a0\u00a0WMAR 2 News Baltimore"
+  },
+  {
+   "title": "Man shot and killed behind Columbia apartment complex - WMAR 2 News Baltimore",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSlgxOTE3RkJjc3o2Slpvb0VmMUNTSXJnSGMzQ2ljeEhOTUVGdnNROFlTbVFZLUllaEVZNHpvclhjd1ZMekVDa0xMQjhscmZLUnVKOWVILTltaTdmTnhkWjhQSmVOMnBETUpreFA2NGsxY2dnTEt6UHRBb0JidjhQTzBtVVFOTGJGckl2eTlhOUhNVl9sZldjeWx3TWp4OUpkcGdKWG1jNzA1WWs?oc=5",
+   "date": "2026-12-18T17:58:00",
+   "source": "WMAR 2 News Baltimore",
+   "desc": "Man shot and killed behind Columbia apartment complex\u00a0\u00a0WMAR 2 News Baltimore"
   },
   {
    "title": "Man fatally shot outside Columbia apartment building, police say - Baltimore Sun",
@@ -317,13 +324,6 @@
    "date": "2026-12-18T15:23:02",
    "source": "Rochester Business Journal",
    "desc": "Henrietta approves development plans for 114-unit apartment complex\u00a0\u00a0Rochester Business Journal"
-  },
-  {
-   "title": "Man shot and killed behind Columbia apartment complex - WMAR 2 News Baltimore",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSlgxOTE3RkJjc3o2Slpvb0VmMUNTSXJnSGMzQ2ljeEhOTUVGdnNROFlTbVFZLUllaEVZNHpvclhjd1ZMekVDa0xMQjhscmZLUnVKOWVILTltaTdmTnhkWjhQSmVOMnBETUpreFA2NGsxY2dnTEt6UHRBb0JidjhQTzBtVVFOTGJGckl2eTlhOUhNVl9sZldjeWx3TWp4OUpkcGdKWG1jNzA1WWs?oc=5",
-   "date": "2026-12-18T11:21:00",
-   "source": "WMAR 2 News Baltimore",
-   "desc": "Man shot and killed behind Columbia apartment complex\u00a0\u00a0WMAR 2 News Baltimore"
   },
   {
    "title": "Multifamily sales rise as CRE deals keep getting done in Buffalo - Buffalo Business First - The Business Journals",
@@ -504,13 +504,6 @@
     "desc": "Yardi Matrix Forecasts Solid Year for Multifamily in 2027\u00a0\u00a0Multifamily Executive"
    },
    {
-    "title": "11,000 apartment units coming to Fort Worth by 2030, study says - Fort Worth Star-Telegram",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmSF83Z01uNXdqTU1pNzRuTGpFZXBaSVpPRXFweVBoYUVBNTBQa0xqNFN0MDVaV0xDbXZvcU5QS2h0ZWlEcnNUSUo2TnVUeDhyTG9MZ2dGbzNvOVBFOGNkaG53WXpUbTljcktKSXRVOEw2ZlZxM1hUWWNQWHVSd9IBfkFVX3lxTE1RNkRfUzNFdFNLeE04b3lWaTlpZEdBbGxONzBLdVY2eUI0cnc0ckhCZUxqZ0kwb0hxYjBIalFjV29LSjNDVldxT0Qxd2JtTWIzS0lLUkI1Q3cyVy1IbVRTTWFsUVJWUm9tNWxBeklXMER1cEpWc09vYTZBcDczUQ?oc=5",
-    "date": "2026-12-17T19:38:47",
-    "source": "Fort Worth Star-Telegram",
-    "desc": "11,000 apartment units coming to Fort Worth by 2030, study says\u00a0\u00a0Fort Worth Star-Telegram"
-   },
-   {
     "title": "Yardi Month-End Close Agent Simplifies the Monthly Close for Property Teams - PropTech Connect",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXlyTG5UMVluamxKTWlxLWdNUC1hZVpPNGpxT2YxRzVLdmJvUWhfVjNwYVJFNTdwX1pQQVpfMzZlUUpvWTBQczhSQlAxcGdUejJOQjVsYkxVTy1vSFFjUGRfNnhWaEFuOVAzVXBJUVBvQnVCSUVYZ0czclJTaEVhb0lodUFaYklCQ0Vzbm5SZEVGcExXUzIwenJ3YUFIZEhldnlhb2hLTQ?oc=5",
     "date": "2026-12-17T16:18:31",
@@ -623,6 +616,13 @@
     "desc": "Exclusive: Trinitas Ventures Sells Nebraska Student Asset for $68M\u00a0\u00a0Multifamily Housing News"
    },
    {
+    "title": "Job Posting - Yardi",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BMEMwSU1vRDVWRkczNDdTcklQUGQwWEVTbkpZXzRGc1RmODlDZGJzODJXM1lqLWJSQzJUcTRwOTBvRFpmWGdyWEE2bWsybURGa2UzMngwbVVzdzNZMFoyTlh4RGs0Nmp3?oc=5",
+    "date": "2026-12-09T06:52:42",
+    "source": "Yardi",
+    "desc": "Job Posting\u00a0\u00a0Yardi"
+   },
+   {
     "title": "Form Property selects Yardi for build-to-rent launch - BE News",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DUkUybzdubkgtR2ItMGlnUTYxbDlucm5vWjU3RUNwaFB2TmgxSGY1ZWRuTzNmWUVQMzRfWHVrRl9KbkxMaVhSbm5zR0dYRi1pUVFKUEdaRVZZR2o3aWNUU2ln?oc=5",
     "date": "2026-12-08T16:07:40",
@@ -641,7 +641,7 @@
    {
     "title": "- Knock | Better leasing results",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FX3MxQ3gzM0RnY3J4RVltaFpXaUJBQUttTzBhODdYNmdESDRzdGtqakdZRDNHNGdlel9OU0VUXzVyVTRVcGVwQ25LU3Bxb2ZOck1TQjJEZHBzMVJpenpr?oc=5",
-    "date": "2026-12-19T20:20:03",
+    "date": "2026-12-20T02:22:40",
     "source": "Knock | Better leasing results",
     "desc": "Knock | Better leasing results"
    },
@@ -682,8 +682,8 @@
    },
    {
     "title": "RealPage Wants Out Of Seattle Tenants' Rental Software Suits - Law360",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnbHpMa2JmTllTTTF3bTRBMkszSkJ3M2NwS0llNEk0VnIxNDYtQlRCcTllWi0wNDlfNlcwSTlaYjQzbU9iMzFXakJybnpkZkdnMHY2WndR0gFWQVVfeXFMUGdsekxrYmZOWVNNMXdtNEEySzNKQnczY3BLSWU0STRWcjE0Ni1CVEJxOWVaLTA0OV82VzBJOVpiNDNtT2IzMVdqQnJuemRmR2cwdjZad1E?oc=5",
-    "date": "2026-12-17T00:09:00",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRHhyeTVOVTN6UEd6SW9TS2htS2N5UWFTWXFLN2xoNExxYWgySkdOVW1tMHVfTmoxdjFUWTBSZWlTQ2VpeVZwQjE1eXZTTkhDU0szSVJtM0M4Ni1RVlZ0SG12VnZjVl9VTDZFbFZDRHpqWkNVMUNYMVRsRzExUExzZzFHSmlCUXp0QUItbGNSNE9LQlZSOVlLcnc1RUZ0OVV50gFWQVVfeXFMUGdsekxrYmZOWVNNMXdtNEEySzNKQnczY3BLSWU0STRWcjE0Ni1CVEJxOWVaLTA0OV82VzBJOVpiNDNtT2IzMVdqQnJuemRmR2cwdjZad1E?oc=5",
+    "date": "2026-12-17T00:09:01",
     "source": "Law360",
     "desc": "RealPage Wants Out Of Seattle Tenants' Rental Software Suits\u00a0\u00a0Law360"
    },
@@ -714,6 +714,13 @@
     "date": "2026-12-10T01:39:12",
     "source": "RealEstateNews.com",
     "desc": "Realpage appoints CFO; GHAR names 2027 president\u00a0\u00a0RealEstateNews.com"
+   },
+   {
+    "title": "November 2026 Student Housing Update - Realpage",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ack5OQjVYS245Y3IzMHVxMkN5dzlHeXppVXd1VDAxaDJZNi1hTFVRQzZHTFN5VWt2aGh6dW91RnlRa2hOLThJUHZlWjhSRS1DZGNXZkJwY0hVSF91YVUxZ3Qyc18wa1dEXzVnN3RYcXVqSHAtZUZTUWQ5eEY?oc=5",
+    "date": "2026-12-09T16:48:45",
+    "source": "Realpage",
+    "desc": "November 2026 Student Housing Update\u00a0\u00a0Realpage"
    },
    {
     "title": "Realpage Names David Call Chief Financial Officer - 01net",
@@ -770,13 +777,6 @@
     "date": "2026-12-06T19:17:06",
     "source": "MLQ.ai",
     "desc": "RealPage $359.9M rent settlement: who qualifies by Jan. 29\u00a0\u00a0MLQ.ai"
-   },
-   {
-    "title": "November 2026 Data Update - Realpage",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13endyX2ZRZVBMM1U5a1VkSzAxOTR0R2ZHTUdaUDVOdXA0MFU0WDBkNGRzQV9kMEt1WXlnYWVlRDFWdXljbWVpX0VQd2JOZFJZMFpzVkVFd2UzR21Ob2dKSEdoUGotTm81UFlnd1ZfMndCQQ?oc=5",
-    "date": "2026-12-04T08:00:00",
-    "source": "Realpage",
-    "desc": "November 2026 Data Update\u00a0\u00a0Realpage"
    }
   ],
   "AppFolio": [
@@ -816,13 +816,6 @@
     "desc": "AppFolio, Inc. (APPF) Stock Forecasts\u00a0\u00a0Yahoo Finance"
    },
    {
-    "title": "Owner Login - AppFolio - AppFolio",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fQ2ZKY0hHa01vSUxSVGg0SkM1cWhlcDV4dFZzZzVUR0pmWDRrRnFybXJqN3FscnJPUDlkNkxIYnpVbFBFSDFpTURtalBxV1BHSVZ5ZkFLc3ZyMkV3YlhF?oc=5",
-    "date": "2026-12-16T23:00:33",
-    "source": "AppFolio",
-    "desc": "Owner Login - AppFolio\u00a0\u00a0AppFolio"
-   },
-   {
     "title": "- AppFolio",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PSG5hNFpPQzRYUEk4b2lYTmxCRjVkREZUdEZ3VzNxMHZKRmt0TFlEYWNkUHRTX2s5d1pMWHd2RHNSRE5LTEsza0VBcXVNYi1NUGV1VEJBV1FZUQ?oc=5",
     "date": "2026-12-16T16:02:23",
@@ -830,11 +823,11 @@
     "desc": "AppFolio"
    },
    {
-    "title": "AppFolio CFO Timothy Eaton sells $305,316 in company stock By Investing.com - Investing.com Nigeria",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU2ctQkRlQl9KSnJrbUZGYk1TV2ozN3VWUVVZd3NRY2dQcWpOSURFVjBMSjhVcWhHeWxRSVl6UUEzLVNtcWozQzlnemtkVTYtMVQtb3NrTmpNMHhQN2lPWlhuZGhEbURPNmlDQ19KM29qYVhyb1JYdjJib2hxR3gtS2w0OWhFYkx3UzR3M2V5MGNwV2RsYzN0WDktcUFYOVRCUEhKUktnX3RqTE5IaEZoczJTQ0FCZmN4?oc=5",
-    "date": "2026-12-15T05:10:57",
-    "source": "Investing.com Nigeria",
-    "desc": "AppFolio CFO Timothy Eaton sells $305,316 in company stock By Investing.com\u00a0\u00a0Investing.com Nigeria"
+    "title": "AppFolio CFO Timothy Eaton sells $305,316 in company stock By Investing.com - Investing.com Canada",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX1NxbmxJMG1nMnBxaGozN25FdEtUeGd1c2lqdFNfNk4tRXBDSUloOEJuTk5mRlVHSXVkSFFlTlllRnV5cXB6SjdoVnktTERRZXVyT0JrRml0NFhKQkd5UW5HYllQczdoU3FCLU96LW1rUl9Ya1M1ZkRneGI2OUYwaEVUNFhwdjV1R216TUV3OU56WFRVUENiWEtzMHRxQ1VDMDR1RUFCX2RLWlNuMElKTzJPR0pFOUJL?oc=5",
+    "date": "2026-12-15T05:11:29",
+    "source": "Investing.com Canada",
+    "desc": "AppFolio CFO Timothy Eaton sells $305,316 in company stock By Investing.com\u00a0\u00a0Investing.com Canada"
    },
    {
     "title": "AppFolio (APPF) CFO Timothy Eaton Sells 1,499 Shares -- Insider Ownership Now 14,266 Shares - GuruFocus",
@@ -842,13 +835,6 @@
     "date": "2026-12-15T02:22:48",
     "source": "GuruFocus",
     "desc": "AppFolio (APPF) CFO Timothy Eaton Sells 1,499 Shares -- Insider Ownership Now 14,266 Shares\u00a0\u00a0GuruFocus"
-   },
-   {
-    "title": "AppFolio (NASDAQ:APPF) Stock: Insider Timothy Mathias Eaton Sells 1,499 Shares - MarketBeat",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMnJfY1JQYzVwR3RtVDFkSFl1YjR3S0ZWUWJoR296a1I2cE5nU0JhMHpjTTVaRzU2V3psem80bzk0RUhxbHFJNXQtX3VTdUJ5NWVNNWc4dnJxQ2s0cnF6bWEtdHFlZjNEQ0dyNHUxeTJnVGw2NmdIaGU0bEZGNnFYS0s4RUpxYWRKaWFVa0dvaHJMMUVLSDJzOVNaak5hbDlLRnRNTHVISndtWnlNWDRlR2ZiejhIMUpTdDhJTFhDb2NzQ2J3MTlIcEZGUXpmeGxJM3c?oc=5",
-    "date": "2026-12-15T00:16:09",
-    "source": "MarketBeat",
-    "desc": "AppFolio (NASDAQ:APPF) Stock: Insider Timothy Mathias Eaton Sells 1,499 Shares\u00a0\u00a0MarketBeat"
    },
    {
     "title": "AppFolio (APPF) CFO Eaton sold 1,499 shares for $305K at $203.68 under a 10b5-1 plan - Quantisnow",
@@ -919,6 +905,20 @@
     "date": "2026-12-09T12:19:00",
     "source": "The Real Deal",
     "desc": "From quarterly reports to real-time answers: what owners now expect from AI\u00a0\u00a0The Real Deal"
+   },
+   {
+    "title": "FolioSpace Help: Login, Apply, Move-In, Pay Rent, Set Up Autopay & More - AppFolio",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UOUNXTlBwcnFValNOQThXeWd5azNKYzBSVFRYR25scmprbnBuWjdISk1OVXcyNVRFcHY4XzBpbF9PRi1zU0R3MjdyUVNXM0EwaWc?oc=5",
+    "date": "2026-12-04T04:33:49",
+    "source": "AppFolio",
+    "desc": "FolioSpace Help: Login, Apply, Move-In, Pay Rent, Set Up Autopay & More\u00a0\u00a0AppFolio"
+   },
+   {
+    "title": "Salesloft and AppFolio $1.89M Data Breach Settlement - openclassactions.com",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQko0SGZVRnMzMERPb3RBQlAtMlN5aW1nSUhyaEQwTVNiSktkcXRCVmkzTlRYWmlXUEphaE9aMnhWZHAydjl0VDA1MUhGNlBxOGFOWmRtMERYZHZRYVBOLWJLa0FzU0R3VVpSNkw1aVV1YWxSdmwxb1FSQTdlQWZBZTlwSWo1R3JSaVg5ck9wRGJHaVNORWl1OUlUS2kyQnJmWGc?oc=5",
+    "date": "2026-12-03T08:00:00",
+    "source": "openclassactions.com",
+    "desc": "Salesloft and AppFolio $1.89M Data Breach Settlement\u00a0\u00a0openclassactions.com"
    }
   ]
  },
